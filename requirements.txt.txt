@@ -1,0 +1,8 @@
+openai==2.29.0
+httpx==0.28.1
+python-telegram-bot==22.7
+python-dotenv==1.2.2
+beautifulsoup4==4.14.3
+APScheduler==3.11.2
+lxml==6.0.2
+PyYAML==6.0.3

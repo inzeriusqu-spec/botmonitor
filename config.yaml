@@ -1,0 +1,17 @@
+sites:
+  - name: "Новости SWGOH"
+    url: "https://forums.ea.com/category/star-wars-galaxy-of-heroes-en/blog/swgoh-game-info-hub-en"
+    interval_minutes: 60
+    selector: "article"
+    notify_diff: true
+
+  - name: "Стратегии SWGOH"
+    url: "https://forums.ea.com/category/star-wars-galaxy-of-heroes-en/discussions/swgoh-strategy-and-tips-en"
+    interval_minutes: 30
+    selector: "li[class*='lia-panel-list-item']"
+    notify_diff: false
+
+settings:
+  max_diff_length: 1500
+  request_timeout: 30
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
